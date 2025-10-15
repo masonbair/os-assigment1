@@ -19,8 +19,8 @@ This program demonstrates **semaphores** and **shared memory** for an Operating 
 
 ### 1. Compile Both Programs
 ```bash
-g++ writer.cpp -o write -lrt -lpthread
-g++ reader.cpp -o read -lrt -lpthread
+g++ writer.cpp -o write
+g++ reader.cpp -o read
 ```
 
 ### 2. Open Two Terminal Windows
@@ -39,7 +39,7 @@ g++ reader.cpp -o read -lrt -lpthread
 ### 4. Test the Communication
 Type messages in the writer terminal and watch them appear instantly in the reader terminal.
 
-Type `quit` to exit both programs.
+Type `quit` or `ctrl c` to exit both programs.
 
 ## Key Concepts
 
